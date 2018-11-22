@@ -1,0 +1,1 @@
+This game is based on the `Po Go` minigame in the `Kung Fu Panda` Xbox 360 game. It appears to be a very simplified version of [Go](https://en.wikipedia.org/wiki/Go_(game)).
