@@ -10,6 +10,9 @@
 - The corners are the most valuable as they cannot be re-taken.
 - Try not to place in the 3 positions around corners as that allows your opponent to place in the corner.
 - Following on from the previous points, the 4 positions around the 4 corner pieces in each corner are very useful to control.
+- In the example below, red is in a good position:
+<br>![image](https://user-images.githubusercontent.com/5454764/48945341-9b6fd180-ef32-11e8-8d59-1532bee2ce06.png)
+- If black plays in the position below the corner, red can take the corner.
 
 #### Text from the [source game](XBox-Minigame):
 > _**Po Go**_
