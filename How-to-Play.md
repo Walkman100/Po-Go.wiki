@@ -1,5 +1,10 @@
-- You have to take an opponent's piece on your turn. If you can't take an opponents piece, you can't play.
-- You take opponent's pieces by placing next to one of their pieces that has a piece of your own after it in one of the eight directions from where you're placing a piece.
+- You have to take an opponent's piece on your turn. If you can't take an opponent's piece, you can't play.
+- You take opponent's pieces by placing next to one of their pieces that has a piece of your own after it in one of the eight directions from where you're placing a piece:
+<br>![image](https://user-images.githubusercontent.com/5454764/48944959-56976b00-ef31-11e8-83e6-095026d1d332.png)
+- For the starting move below, red can play in any of the starred positions, as there is an opponent's piece to take with a red piece after it.
+<br>![image](https://user-images.githubusercontent.com/5454764/48943387-bc80f400-ef2b-11e8-9e57-c3665bcca252.png)
+- In the example below, if red plays in the starred position, they will take three opponent's pieces.
+<br>![image](https://user-images.githubusercontent.com/5454764/48943902-6319c480-ef2d-11e8-87e9-4b8a0582ca26.png)
 
 #### Tips:
 - The corners are the most valuable as they cannot be re-taken.
